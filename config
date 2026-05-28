@@ -1,0 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Vighnesh152/harnessing-ec2-vpc-mobaxterm-for-cutting-edge-entity-hosting.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "undefined"]
+	vscode-merge-base = origin/main
+[branch "main"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/main
